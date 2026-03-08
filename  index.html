@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, любимая мама!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Падающие лепестки -->
+        <div class="petals-container" id="petalsContainer"></div>
+        
+        <!-- Главный экран -->
+        <div class="main-content">
+            <div class="greeting-card">
+                <div class="card-header">
+                    <h1 class="title animate-title">💐 С 8 Марта! 💐</h1>
+                    <div class="subtitle">Дорогой мамочке</div>
+                </div>
+                
+                <div class="gif-container">
+                    <img src="1.gif" alt="Поздравление" class="main-gif">
+                    <div class="gif-overlay"></div>
+                </div>
+                
+                <div class="message-section">
+                    <p class="message-text">
+                        Мама, ты самый родной и любимый человек!<br>
+                        Спасибо за твою бесконечную любовь, заботу и тепло.<br>
+                        Желаю тебе здоровья, счастья и весеннего настроения!
+                    </p>
+                    
+                    <div class="signature">
+                        <span>С любовью,</span>
+                        <span class="name">Твой Дима ❤️</span>
+                    </div>
+                </div>
+                
+                <div class="interactive-buttons">
+                    <button class="btn btn-flowers" onclick="createFlowerBurst()">
+                        🌸 Послать цветы
+                    </button>
+                    <button class="btn btn-heart" onclick="toggleHearts()">
+                        💖 Обнять
+                    </button>
+                    <button class="btn btn-music" onclick="toggleMusic()">
+                        🎵 Включить музыку
+                    </button>
+                </div>
+                
+                <div class="hearts-container" id="heartsContainer"></div>
+            </div>
+        </div>
+        
+        <!-- Плавающие элементы -->
+        <div class="floating-elements">
+            <div class="flower flower-1">🌺</div>
+            <div class="flower flower-2">🌻</div>
+            <div class="flower flower-3">🌷</div>
+            <div class="flower flower-4">🌼</div>
+            <div class="flower flower-5">🌹</div>
+        </div>
+    </div>
+    
+    <audio id="music" loop>
+        <source src="spring-music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
